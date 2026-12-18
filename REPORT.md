@@ -5,10 +5,10 @@
 |---|---|
 | Student Name | Honey Priya |
 | University Roll Number | 202401100300127 |
-| Subject | Software Engineering and Software Delivery (SSED) |
+| Subject | SSED (AI316B) |
 | Date | 18 December 2026 |
 | Repository | https://github.com/Honey186/SSED-ESE-Set-A |
-| Pull Request URL | Add the created PR URL here before final submission |
+| Pull Request URL | https://github.com/atindeRR/SSED-ESE-Set-A/pull/185 |
 
 ## 1. Aim and objectives
 
@@ -42,6 +42,8 @@ The Minikube profile bookstore-lab was initialized using the Docker driver. The 
 The catalogue loaded through localhost:8080 and the demo order endpoint returned HTTP 201 in testing.
 
 ![Bookstore catalogue](screenshots/07_Bookstore_Catalogue.png)
+
+![Successful demo order](screenshots/08_Demo_Order_Accepted.png)
 
 ## 4. Q2 — Monitoring and alerting
 
@@ -98,7 +100,9 @@ A controlled invalid-price POST request to the local API generated HTTP 500 resp
 ![Controlled error test](screenshots/16_Controlled_Error_Test.png)
 ![Alert pending](screenshots/17_Alert_Pending.png)
 
-The student confirmed completing the final firing screenshot; add the saved screenshot to the evidence folder.
+The alert subsequently reached its Firing state, with a recorded error rate of approximately 43.78%.
+
+![Final alert firing](screenshots/18_Alert_Firing.png)
 
 ## 5. Access and verification
 
@@ -114,6 +118,8 @@ Consult README.md for setup and port-forward commands. These localhost URLs requ
 
 The Online Bookstore was containerized, deployed and monitored in a local Kubernetes cluster. The monitoring stack captured application and container metrics, and the threshold-based Grafana alert responded to a controlled test. The project demonstrates an end-to-end DevOps workflow for deployment and observability.
 
-## 7. Evidence to add before submission
+## 7. Pull request
 
-Include the additional locally saved screenshots for cluster readiness, build/push, resources and PVC, demo order, metrics endpoint and final alert firing. Export the live Grafana alert rule and dashboard JSON, add the PR URL, then commit and push all deliverables.
+[Pull request #185](https://github.com/atindeRR/SSED-ESE-Set-A/pull/185) was opened from the student fork to the instructor repository.
+
+![Open pull request](screenshots/19_Pull_Request_Open.png)

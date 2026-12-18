@@ -12,7 +12,7 @@ This project containerizes a React/Vite frontend and Node.js/Express API backed 
 - Upstream: [atindeRR/SSED-ESE-Set-A](https://github.com/atindeRR/SSED-ESE-Set-A)
 - Backend image: [honeypriya186/bookstore-backend:v1](https://hub.docker.com/r/honeypriya186/bookstore-backend)
 - Frontend image: [honeypriya186/bookstore-frontend:v1](https://hub.docker.com/r/honeypriya186/bookstore-frontend)
-- Pull request: **Add the created PR URL here before final submission.**
+- Pull request: https://github.com/atindeRR/SSED-ESE-Set-A/pull/185
 
 ## Prerequisites
 
